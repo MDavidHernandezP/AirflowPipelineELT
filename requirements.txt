@@ -1,0 +1,24 @@
+# ============================================================================
+# WATER QUALITY ELT PIPELINE - DEPENDENCIAS
+# ============================================================================
+
+# Core Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+# Data Generation
+faker==20.1.0
+
+# Airflow (ya incluido en la imagen base)
+# apache-airflow==2.7.3
+
+# Data Serialization
+pyarrow==14.0.1
+fastparquet==2023.10.1
+
+# Utilities
+python-dotenv==1.0.0
